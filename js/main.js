@@ -21,6 +21,7 @@ window.JellyTruck = {
         );
 
         this.game.scale.scaleMode = Phaser.ScaleManager.SHOW_ALL;
+        this.game.scale.setShowAll();
         this.game.scale.pageAlignHorizontally = true;
         this.game.scale.pageAlignVertically = true;
         this.game.scale.refresh();
@@ -32,9 +33,3 @@ window.JellyTruck = {
 window.addEventListener("DOMContentLoaded", function () {
     window.JellyTruck.main();
 }, false);
-
-window.addEventListener("resize", function () {
-    if (window.JellyTruck.game) {
-        window.JellyTruck.game.scale.refresh();
-    }
-});
